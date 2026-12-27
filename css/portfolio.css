@@ -272,15 +272,59 @@ button:focus-visible {
 
 /* Hero */
 .hero {
-  padding: 72px 0 84px;
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  padding: 88px 0 96px;
   border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  background-color: var(--bg-base);
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
-  gap: 56px;
-  align-items: center;
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 18% center;
+}
+
+.hero-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(11, 15, 20, 0.12) 0%,
+      rgba(11, 15, 20, 0.52) 38%,
+      rgba(11, 15, 20, 0.9) 56%,
+      rgba(11, 15, 20, 0.97) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(11, 15, 20, 0.35) 0%,
+      rgba(11, 15, 20, 0) 24%,
+      rgba(11, 15, 20, 0.85) 86%,
+      var(--bg-base) 100%
+    );
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  margin-left: auto;
+  max-width: 600px;
 }
 
 .hero-kicker {
@@ -294,7 +338,7 @@ button:focus-visible {
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 4.4vw, 3.5rem);
+  font-size: clamp(2.35rem, 4.5vw, 3.6rem);
   font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1.08;
@@ -307,7 +351,7 @@ button:focus-visible {
   line-height: 1.65;
   color: var(--text-secondary);
   margin: 0 0 30px;
-  max-width: 58ch;
+  max-width: 56ch;
 }
 
 .hero-lead strong {
@@ -339,73 +383,45 @@ button:focus-visible {
   color: var(--accent);
 }
 
-/* Hero Visual Card */
-.hero-aside {
+/* About Author Chip */
+.author-row {
   display: flex;
-  flex-direction: column;
-  gap: 14px;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
 }
 
-.portrait-card {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 12px;
-}
-
-.portrait-frame {
-  border-radius: var(--radius-md);
+.author-avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
   overflow: hidden;
+  border: 1px solid var(--border-strong);
   background: #1a212b;
-  aspect-ratio: 4 / 4.2;
+  flex-shrink: 0;
 }
 
-.portrait-frame img {
+.author-avatar img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 14%;
-  transform: scale(1.08);
-  filter: contrast(1.03);
+  transform: scale(1.12);
 }
 
-.portrait-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 12px 6px 4px;
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
-}
-
-.portrait-footer strong {
+.author-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
   color: var(--text-primary);
-  font-weight: 600;
+  margin: 0 0 2px;
 }
 
-.focus-strip {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 14px 16px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  font-size: 0.85rem;
-}
-
-.focus-label {
+.author-meta {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-}
-
-.focus-value {
-  color: var(--text-primary);
-  font-weight: 500;
+  font-size: 0.78rem;
+  color: var(--accent);
+  margin: 0;
 }
 
 /* Sections */
@@ -1041,13 +1057,38 @@ button:focus-visible {
 
 /* Responsive */
 @media (max-width: 980px) {
-  .hero-grid,
-  .about-grid {
-    grid-template-columns: 1fr;
+  .hero {
+    display: block;
+    min-height: auto;
+    padding: 0 0 56px;
   }
 
-  .hero-aside {
-    max-width: 360px;
+  .hero-backdrop {
+    position: relative;
+    height: 260px;
+  }
+
+  .hero-backdrop img {
+    object-position: 24% 20%;
+  }
+
+  .hero-backdrop::after {
+    background: linear-gradient(
+      180deg,
+      rgba(11, 15, 20, 0.1) 0%,
+      rgba(11, 15, 20, 0.35) 55%,
+      var(--bg-base) 100%
+    );
+  }
+
+  .hero-content {
+    margin-left: 0;
+    max-width: 100%;
+    padding-top: 16px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
   }
 
   .demos-grid {
@@ -1069,8 +1110,8 @@ button:focus-visible {
     padding: 60px 0;
   }
 
-  .hero {
-    padding: 48px 0 60px;
+  .hero-backdrop {
+    height: 230px;
   }
 
   .work-grid,
