@@ -34,9 +34,9 @@
 
         <nav aria-label="Primary navigation">
           <ul class="nav-links">
+            <li><a href="#about" class="nav-link">About</a></li>
             <li><a href="#work" class="nav-link">Work</a></li>
             <li><a href="#demos" class="nav-link">Live Demos</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
             <li><a href="#contact" class="nav-link">Contact</a></li>
           </ul>
         </nav>
@@ -87,9 +87,9 @@
 
     <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
       <ul class="mobile-nav-list">
+        <li><a href="#about">About</a></li>
         <li><a href="#work">Work</a></li>
         <li><a href="#demos">Live Demos</a></li>
-        <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <div class="mobile-socials">
@@ -128,6 +128,111 @@
               <a href="https://www.linkedin.com/in/nikhil-chand-1635b1195/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
               <a href="https://huggingface.co/gnikhilchand" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a>
               <a href="mailto:gnikhilchand123@gmail.com">gnikhilchand123@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-elevated">
+        <div class="container">
+          <div class="about-grid">
+            <div>
+              <p class="section-eyebrow">About</p>
+              <h2 class="section-title" style="margin-bottom: 22px;">From Mechanical Engineering to Production AI</h2>
+              <div class="author-row">
+                <div class="author-avatar">
+                  <img src="images/profile_photo.jpg" alt="Gudeme Nikhil Chand" />
+                </div>
+                <div>
+                  <p class="author-name">Gudeme Nikhil Chand</p>
+                  <p class="author-meta">IIT Madras · Kaggle 2nd Place (0.999 F1) · India / Remote</p>
+                </div>
+              </div>
+              <p class="about-prose">
+                I started in <strong>Mechanical Engineering</strong> (B.Tech., KSRM College), where physical systems only work if every tolerance holds. That systems mindset carried directly into my
+                <a href="https://app.onlinedegree.iitm.ac.in/student/21F1003825" target="_blank" rel="noopener noreferrer" class="about-inline-link">B.S. in Data Science at IIT Madras</a>
+                (with a Minor in Cloud Computing for AI) and into my work shipping real-time vision and agentic systems.
+              </p>
+              <p class="about-prose">
+                Whether fine-tuning six-class industrial safety detectors, optimizing GPU pipelines for 2076×3088 brain imaging scans, or mentoring engineers on clinical U-Net workflows, I care most about the gap between a promising model and dependable software.
+              </p>
+
+              <div class="stack-lines">
+                <div class="stack-row">
+                  <span class="stack-key">Vision &amp; Edge</span>
+                  <span class="stack-val">PyTorch · Deformable DETR · YOLOv8 · RT-DETR · ByteTrack · MONAI · OpenCV</span>
+                </div>
+                <div class="stack-row">
+                  <span class="stack-key">GenAI &amp; Agents</span>
+                  <span class="stack-val">Multi-Agent Systems · LangChain · RAG · FAISS · ChromaDB · CLIP · DeBERTa · LoRA</span>
+                </div>
+                <div class="stack-row">
+                  <span class="stack-key">Infra &amp; Code</span>
+                  <span class="stack-val">Python · FastAPI · Docker · AWS S3 · CVAT · WebSockets · SQL · C++ · MATLAB</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="journey-panel">
+              <div class="journey-header">
+                <p class="journey-label">Where I've Built</p>
+                <h3 class="journey-title">Recent Engineering Roles</h3>
+              </div>
+
+              <div class="journey-tabs" role="tablist" aria-label="Engineering roles">
+                <button type="button" class="journey-tab active" role="tab" aria-selected="true" data-role="detect">
+                  Detect Technologies
+                </button>
+                <button type="button" class="journey-tab" role="tab" aria-selected="false" data-role="nemi">
+                  NEMI Education
+                </button>
+                <button type="button" class="journey-tab" role="tab" aria-selected="false" data-role="iitm">
+                  IITM Brain Center
+                </button>
+              </div>
+
+              <div id="role-detect" class="journey-role-panel active" role="tabpanel">
+                <p class="role-meta">Jun 2026 – Dec 2026 · Mumbai</p>
+                <h4 class="role-heading">Artificial Intelligence Engineer</h4>
+                <p class="role-summary">
+                  Built and optimized end-to-end AI video processing pipelines and a six-model production architecture for real-time industrial safety vision. Engineered automated relearning workflows across AWS S3 and CVAT, fine-tuning 6-class Deformable DETR models and stabilizing live inference services.
+                </p>
+                <div class="role-highlights">
+                  <span class="tag">6-Model CV Architecture</span>
+                  <span class="tag">Deformable DETR</span>
+                  <span class="tag">AWS S3 &amp; CVAT</span>
+                  <span class="tag">MLOps Relearning</span>
+                </div>
+              </div>
+
+              <div id="role-nemi" class="journey-role-panel" role="tabpanel">
+                <p class="role-meta">Mar 2026 – Jun 2026 · Remote</p>
+                <h4 class="role-heading">SME &amp; Guest Faculty — AI in Medical Imaging</h4>
+                <p class="role-summary">
+                  Taught CNNs, U-Net architectures, DICOM metadata handling, and clinical validation metrics (Dice, IoU) using MONAI. Mentored engineers and students shipping end-to-end capstones for TB X-ray screening, CT stroke triage, and MRI brain tumor segmentation.
+                </p>
+                <div class="role-highlights">
+                  <span class="tag">MONAI</span>
+                  <span class="tag">U-Net &amp; CNNs</span>
+                  <span class="tag">DICOM Pipelines</span>
+                  <span class="tag">X-Ray / CT / MRI</span>
+                </div>
+              </div>
+
+              <div id="role-iitm" class="journey-role-panel" role="tabpanel">
+                <p class="role-meta">May 2025 – Jul 2025 · Chennai</p>
+                <h4 class="role-heading">Computer Vision Intern — Sudha Gopalakrishnan Brain Center</h4>
+                <p class="role-summary">
+                  Built GPU-accelerated image processing pipelines for high-resolution (2076×3088) brain imaging datasets at
+                  <a href="https://iitm.humanbrain.in/index.html" target="_blank" rel="noopener noreferrer" class="about-inline-link">IIT Madras Brain Center</a>,
+                  implementing MSRCR illumination enhancement, noise reduction, and feature extraction validated with researchers.
+                </p>
+                <div class="role-highlights">
+                  <span class="tag">GPU Image Pipelines</span>
+                  <span class="tag">2076×3088 Resolution</span>
+                  <span class="tag">MSRCR Enhancement</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -452,111 +557,6 @@
                 Browse GitHub ↗
               </a>
             </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="section">
-        <div class="container">
-          <div class="about-grid">
-            <div>
-              <p class="section-eyebrow">About</p>
-              <h2 class="section-title" style="margin-bottom: 22px;">From Mechanical Engineering to Production AI</h2>
-              <div class="author-row">
-                <div class="author-avatar">
-                  <img src="images/profile_photo.png" alt="Gudeme Nikhil Chand" />
-                </div>
-                <div>
-                  <p class="author-name">Gudeme Nikhil Chand</p>
-                  <p class="author-meta">IIT Madras · Kaggle 2nd Place (0.999 F1) · India / Remote</p>
-                </div>
-              </div>
-              <p class="about-prose">
-                I started in <strong>Mechanical Engineering</strong> (B.Tech., KSRM College), where physical systems only work if every tolerance holds. That systems mindset carried directly into my
-                <a href="https://app.onlinedegree.iitm.ac.in/student/21F1003825" target="_blank" rel="noopener noreferrer" class="about-inline-link">B.S. in Data Science at IIT Madras</a>
-                (with a Minor in Cloud Computing for AI) and into my work shipping real-time vision and agentic systems.
-              </p>
-              <p class="about-prose">
-                Whether fine-tuning six-class industrial safety detectors, optimizing GPU pipelines for 2076×3088 brain imaging scans, or mentoring engineers on clinical U-Net workflows, I care most about the gap between a promising model and dependable software.
-              </p>
-
-              <div class="stack-lines">
-                <div class="stack-row">
-                  <span class="stack-key">Vision &amp; Edge</span>
-                  <span class="stack-val">PyTorch · Deformable DETR · YOLOv8 · RT-DETR · ByteTrack · MONAI · OpenCV</span>
-                </div>
-                <div class="stack-row">
-                  <span class="stack-key">GenAI &amp; Agents</span>
-                  <span class="stack-val">Multi-Agent Systems · LangChain · RAG · FAISS · ChromaDB · CLIP · DeBERTa · LoRA</span>
-                </div>
-                <div class="stack-row">
-                  <span class="stack-key">Infra &amp; Code</span>
-                  <span class="stack-val">Python · FastAPI · Docker · AWS S3 · CVAT · WebSockets · SQL · C++ · MATLAB</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="journey-panel">
-              <div class="journey-header">
-                <p class="journey-label">Where I've Built</p>
-                <h3 class="journey-title">Recent Engineering Roles</h3>
-              </div>
-
-              <div class="journey-tabs" role="tablist" aria-label="Engineering roles">
-                <button type="button" class="journey-tab active" role="tab" aria-selected="true" data-role="detect">
-                  Detect Technologies
-                </button>
-                <button type="button" class="journey-tab" role="tab" aria-selected="false" data-role="nemi">
-                  NEMI Education
-                </button>
-                <button type="button" class="journey-tab" role="tab" aria-selected="false" data-role="iitm">
-                  IITM Brain Center
-                </button>
-              </div>
-
-              <div id="role-detect" class="journey-role-panel active" role="tabpanel">
-                <p class="role-meta">Jun 2026 – Dec 2026 · Mumbai</p>
-                <h4 class="role-heading">Artificial Intelligence Engineer</h4>
-                <p class="role-summary">
-                  Built and optimized end-to-end AI video processing pipelines and a six-model production architecture for real-time industrial safety vision. Engineered automated relearning workflows across AWS S3 and CVAT, fine-tuning 6-class Deformable DETR models and stabilizing live inference services.
-                </p>
-                <div class="role-highlights">
-                  <span class="tag">6-Model CV Architecture</span>
-                  <span class="tag">Deformable DETR</span>
-                  <span class="tag">AWS S3 &amp; CVAT</span>
-                  <span class="tag">MLOps Relearning</span>
-                </div>
-              </div>
-
-              <div id="role-nemi" class="journey-role-panel" role="tabpanel">
-                <p class="role-meta">Mar 2026 – Jun 2026 · Remote</p>
-                <h4 class="role-heading">SME &amp; Guest Faculty — AI in Medical Imaging</h4>
-                <p class="role-summary">
-                  Taught CNNs, U-Net architectures, DICOM metadata handling, and clinical validation metrics (Dice, IoU) using MONAI. Mentored engineers and students shipping end-to-end capstones for TB X-ray screening, CT stroke triage, and MRI brain tumor segmentation.
-                </p>
-                <div class="role-highlights">
-                  <span class="tag">MONAI</span>
-                  <span class="tag">U-Net &amp; CNNs</span>
-                  <span class="tag">DICOM Pipelines</span>
-                  <span class="tag">X-Ray / CT / MRI</span>
-                </div>
-              </div>
-
-              <div id="role-iitm" class="journey-role-panel" role="tabpanel">
-                <p class="role-meta">May 2025 – Jul 2025 · Chennai</p>
-                <h4 class="role-heading">Computer Vision Intern — Sudha Gopalakrishnan Brain Center</h4>
-                <p class="role-summary">
-                  Built GPU-accelerated image processing pipelines for high-resolution (2076×3088) brain imaging datasets at
-                  <a href="https://iitm.humanbrain.in/index.html" target="_blank" rel="noopener noreferrer" class="about-inline-link">IIT Madras Brain Center</a>,
-                  implementing MSRCR illumination enhancement, noise reduction, and feature extraction validated with researchers.
-                </p>
-                <div class="role-highlights">
-                  <span class="tag">GPU Image Pipelines</span>
-                  <span class="tag">2076×3088 Resolution</span>
-                  <span class="tag">MSRCR Enhancement</span>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>
